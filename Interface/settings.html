@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" type="icon" href="Assets/Logo.png">
+  <title>Jarvis </title>
+
+  <script type="text/javascript" src="/eel.js"></script>
+
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+
+  <link rel="stylesheet" type="text/css" href="CSS//interface.css">
+  <link rel="stylesheet" type="text/css" href="CSS//sidebar.css">
+
+  <style>
+    * {
+      font-family: 'Source Sans Pro', sans-serif;
+    }
+
+    .box {
+      background-color: #dbeafe;
+      /* light blue color */
+    }
+
+    .topbar {
+      height: 100px;
+      width: 100%;
+      background-color: #1E1F20;
+      border-radius: 40px;
+      position: relative;
+      margin-top: 25px;
+    }
+
+    #topbar-logo {
+      width: 75px;
+      height: 75px;
+      border-radius: 40px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 1%;
+    }
+
+    #topbar-title {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: calc(75px + 1% + 15px);
+      font-size: 20pt;
+      font-weight: bold;
+      color: white;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+  <div class="cursor"></div>
+  <div class="cursor2"></div>
+
+
+  <div class="main">
+    <nav class="sidebar">
+      <header>
+        <div class="image-text">
+          <span class="image">
+            <img src="Assets/Logo.png" alt="">
+          </span>
+
+          <div class="text logo-text">
+            <span class="name">Jarvis</span>
+            <span class="profession">Your personal AI</span>
+          </div>
+        </div>
+
+        <i class='bx bx-chevron-right toggle'></i>
+      </header>
+
+      <div class="menu-bar">
+        <div class="menu">
+          <ul class="menu-links">
+            <li class="nav-link">
+              <a href="index.html">
+                <i class='bx bx-home-alt icon'></i>
+                <span class="text nav-text">Interface</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="chat.html">
+                <i class='bx bx-message-dots icon'></i>
+                <span class="text nav-text">Chat</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="summariser.html">
+                <i class='bx bx-text icon'></i>
+                <span class="text nav-text">Summariser</span>
+              </a>
+            </li>
+            <li class="nav-link">
+              <a href="pdfchat.html">
+                <i class='bx bxs-file-pdf icon'></i>
+                <span class="text nav-text">Chat With PDF</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bottom-content">
+          <li class="">
+            <a href="settings.html">
+              <i class='bx bx-cog icon'></i>
+              <span class="text nav-text">Settings</span>
+            </a>
+          </li>
+          <li class="">
+            <a id="ExitBtn">
+              <i class='bx bx-log-out icon'></i>
+              <span class="text nav-text">Exit</span>
+            </a>
+          </li>
+
+
+        </div>
+      </div>
+
+    </nav>
+
+    <div class="windows">
+      <div id="Summariser_window">
+        <div class="topbar">
+          <img src="Assets/Settings.jpg" id="topbar-logo">
+          <div id="topbar-title">SETTINGS</div>
+        </div>
+
+        <!-- THEMES -->
+        <div style="
+            position: absolute;
+            bottom: 3.3vh;
+
+          
+            width: calc(74vw / 2 - 20px);
+            height: calc(100vh - 5rem - 15vh - 30px - 20px - 25px + 14vh);
+            background: #1E1F20;
+            /* margin-top: 10px;
+            margin-bottom: 10px; */
+            border-radius: 15px;
+
+          ">
+
+          <h1 style="font-size: 32pt; font-family: 'Poppins'; font-weight: bold; padding: 8px;">THEMES</h1>
+          <hr>
+          <style>
+            .theme-box>img {
+              width: 100px;
+              height: 100px;
+              margin: 10px;
+            }
+
+            .theme-box {
+              width: 95%;
+              height: 100px;
+              margin: 10px;
+              background-color: black;
+              border-radius: 10px;
+            }
+
+            .theme-box:hover {
+              outline: rgb(51 65 85) 2px solid;
+            }
+
+            .theme-box>h1 {
+              float: right;
+              margin-right: 40%;
+              font-size: 30pt;
+              color: white;
+              margin-top: 50px;
+              transform: translate(0, -50%);
+            }
+          </style>
+          <div class="theme-box">
+            <h1>Blue</h1>
+            <img src="Assets/blue.gif">
+          </div>
+
+          <div class="theme-box">
+            <h1>Red</h1>
+            <img src="Assets/red.gif">
+          </div>
+
+          <!-- <div class="theme-box">
+            <img src="">
+          </div>
+
+          <div class="theme-box">
+            <img src="">
+          </div> -->
+
+        </div>
+
+        <!-- CONTACT DIV -->
+        <div style="
+          
+            position: absolute;
+            bottom: 3.3vh;
+            right: calc(10vw + 3px);
+            width: calc(74vw / 2 - 20px);
+            height: calc(100vh - 5rem - 15vh - 30px - 20px - 25px + 14vh);
+            background: #1E1F20;
+            margin-right: -4px;
+            border-radius: 15px;
+            padding: 10px;
+
+        ">
+        <h1 style="font-size: 32pt; font-family: 'Poppins'; font-weight: bold; padding: -2px;">CONTACTS</h1>
+        <hr>
+              <div class="w-full mt-3">
+                <form class="mb-4 rounded bg-black px-8 pb-8 pt-6 shadow-md">
+                  <div class="mb-4">
+                    <input class="focus:shadow-outline w-full appearance-none rounded border px-3 py-2 leading-tight text-gray-700 shadow focus:outline-none" id="username" type="text" placeholder="Contact name: John Doe" />
+                  </div>
+                  <div class="mb-6">
+                    <input class="focus:shadow-outline mb-3 w-full appearance-none rounded border border-red-500 px-3 py-2 leading-tight text-gray-700 shadow focus:outline-none" id="password" placeholder="Phone no: +91**********" />
+                    <!-- <p class="text-xs italic text-red-500">Please choose a password.</p> -->
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <button class="focus:shadow-outline rounded bg-blue-500 px-4 py-2 font-bold text-white hover:bg-blue-700 focus:outline-none" type="button">Add User</button>
+                  </div>
+                </form>
+              </div>
+              <div class="mb-2 flex h-[6vh] w-[100%] rounded-xl bg-black p-2">
+                <div class="flex w-[85%] items-center bg-[#000] text-white">
+                  <img src="https://cdn-icons-png.flaticon.com/512/6596/6596121.png" alt="" class="mr-1 mt-1 h-[32px] w-[32px] rounded-full" />
+                  <div class="text-[1.5rem] text-slate-100">Arnav Singh</div>
+                  <div class="text-md mt-2 px-3 text-slate-400">+91 98765 43210</div>
+                </div>
+                <div class="bg- flex w-[15%] items-center justify-end bg-black text-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(250, 250, 250, 1);"><path d="M6 7H5v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7H6zm4 12H8v-9h2v9zm6 0h-2v-9h2v9zm.618-15L15 2H9L7.382 4H3v2h18V4z"></path></svg>
+                </div>
+              </div>
+              <div class="mb-2 flex h-[6vh] w-[100%] rounded-xl bg-black p-2">
+                <div class="flex w-[85%] items-center bg-[#000] text-white">
+                  <img src="https://cdn-icons-png.flaticon.com/512/6596/6596121.png" alt="" class="mr-1 mt-1 h-[32px] w-[32px] rounded-full" />
+                  <div class="text-[1.5rem] text-slate-100">Aarush Jaiswal</div>
+                  <div class="text-md mt-2 px-3 text-slate-400">+91 91234 56789</div>
+                </div>
+                <div class="bg- flex w-[15%] items-center justify-end bg-black text-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(250, 250, 250, 1);"><path d="M6 7H5v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7H6zm4 12H8v-9h2v9zm6 0h-2v-9h2v9zm.618-15L15 2H9L7.382 4H3v2h18V4z"></path></svg>
+                </div>
+              </div>
+              <div class="mb-2 flex h-[6vh] w-[100%] rounded-xl bg-black p-2">
+                <div class="flex w-[85%] items-center bg-[#000] text-white">
+                  <img src="https://cdn-icons-png.flaticon.com/512/6596/6596121.png" alt="" class="mr-1 mt-1 h-[32px] w-[32px] rounded-full" />
+                  <div class="text-[1.5rem] text-slate-100">Shubham Sengupta</div>
+                  <div class="text-md mt-2 px-3 text-slate-400">+91 87654 32109</div>
+                </div>
+                <div class="bg- flex w-[15%] items-center justify-end bg-black text-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(250, 250, 250, 1);"><path d="M6 7H5v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7H6zm4 12H8v-9h2v9zm6 0h-2v-9h2v9zm.618-15L15 2H9L7.382 4H3v2h18V4z"></path></svg>
+                </div>
+              </div>
+              <div class="mb-2 flex h-[6vh] w-[100%] rounded-xl bg-black p-2">
+                <div class="flex w-[85%] items-center bg-[#000] text-white">
+                  <img src="https://cdn-icons-png.flaticon.com/512/6596/6596121.png" alt="" class="mr-1 mt-1 h-[32px] w-[32px] rounded-full" />
+                  <div class="text-[1.5rem] text-slate-100">Aakanksh Shrivastava</div>
+                  <div class="text-md mt-2 px-3 text-slate-400">+91 76543 21098</div>
+                </div>
+                <div class="bg- flex w-[15%] items-center justify-end bg-black text-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(250, 250, 250, 1);"><path d="M6 7H5v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7H6zm4 12H8v-9h2v9zm6 0h-2v-9h2v9zm.618-15L15 2H9L7.382 4H3v2h18V4z"></path></svg>
+                </div>
+              </div>
+              <div class="mb-2 flex h-[6vh] w-[100%] rounded-xl bg-black p-2">
+                <div class="flex w-[85%] items-center bg-[#000] text-white">
+                  <img src="https://cdn-icons-png.flaticon.com/512/6596/6596121.png" alt="" class="mr-1 mt-1 h-[32px] w-[32px] rounded-full" />
+                  <div class="text-[1.5rem] text-slate-100">Sahil Jain</div>
+                  <div class="text-md mt-2 px-3 text-slate-400">+91 65432 10987</div>
+                </div>
+                <div class="bg- flex w-[15%] items-center justify-end bg-black text-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(250, 250, 250, 1);"><path d="M6 7H5v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7H6zm4 12H8v-9h2v9zm6 0h-2v-9h2v9zm.618-15L15 2H9L7.382 4H3v2h18V4z"></path></svg>
+                </div>
+              </div>
+            
+      </div>
+    </div>
+  </div>
+  <script src="JS//script.js"></script>
+  <script src="JS//rclick.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</body>
+
+</html>
